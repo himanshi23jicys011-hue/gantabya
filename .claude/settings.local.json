@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la C:/Users/2654a/Documents/harsh/gantabya_new/backend_gantabya/.env*)",
+      "Bash(npm run:*)",
+      "Bash(npx tsc:*)",
+      "Bash(echo \"EXIT_CODE=$?\")",
+      "Bash(awk 'NR>=140 && NR<=170 {printf \"%d: %s\\\\n\", NR, $0}' gantabya_front/src/components/SeatLayoutEditor.tsx)",
+      "Bash(ls node_modules/react-icons/fa/)",
+      "Bash(node -e \"const f=require\\('react-icons/fa'\\); console.log\\('FaCouch', !!f.FaCouch\\); console.log\\('FaToilet', !!f.FaToilet\\); console.log\\('FaRestroom', !!f.FaRestroom\\);\")",
+      "Bash(grep -n \"interface Seat\" src/pages/booking-page.tsx; sed -n '/interface Seat /,/^}/p' src/pages/booking-page.tsx | head -40)",
+      "Bash(node_modules/.bin/tsc --noEmit --module nodenext --moduleResolution nodenext --target es2020 --strict --skipLibCheck --esModuleInterop prisma/seed-sleeper-test.ts)",
+      "Bash(echo \"DONE\\($?\\)\")",
+      "Bash(node_modules/.bin/tsc --noEmit)",
+      "Bash(echo \"BACK\\($?\\)\")",
+      "Bash(node_modules/.bin/tsc --noEmit -p tsconfig.app.json)",
+      "Bash(echo \"FRONT\\($?\\)\")",
+      "Bash(awk '/model Payment /,/^}/' backend_gantabya/prisma/schema.prisma)",
+      "Bash(awk '/model BookingGroup /,/^}/' backend_gantabya/prisma/schema.prisma)",
+      "Bash(node /tmp/claude-1000/-home-ankush-Documents-coding-harsh-gantabya/b31aac14-1023-4523-a4a7-95cb64f576f4/scratchpad/pdftest.mjs)"
+    ],
+    "additionalDirectories": [
+      "/home/ankush/Documents/coding/harsh/gantabya/gantabya_front/src/pages"
+    ]
+  }
+}
